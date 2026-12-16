@@ -20,8 +20,10 @@ DOMAIN-SUFFIX,163.com
 DOMAIN-SUFFIX,bilibili.com
 DOMAIN-SUFFIX,foxnest.pro
 DOMAIN-SUFFIX,kuwo.cn
-DOMAIN-SUFFIX,1yunti.net
 DOMAIN-SUFFIX,apple.com
+DOMAIN-SUFFIX,hypergryph.com
+DOMAIN-SUFFIX,feishucdn.com
+DOMAIN-SUFFIX,bing.com
 
 #Steam
 DOMAIN-SUFFIX,steamcontent.com
